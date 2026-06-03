@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Project Faintz Launcher": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
